@@ -28,6 +28,7 @@ namespace Assigment_3
             #endregion
             #region Practical Questions
 
+
             Cinema cinema = new Cinema("Cairo Cinema");
 
             cinema.OpenCinema();
